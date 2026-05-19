@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devanur - Contact & Reservations</title>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+
+    <div class="barra-progreso" id="scroll-progress"></div>
+
+    <nav class="navbar" id="navbar">
+      <a class="logo-nav" href="../index.html">devanur</a>
+
+      <div class="menu-escritorio">
+        <a class="enlace-nav" href="../index.html">Home<span></span></a>
+        <a class="enlace-nav" href="team.html">Team<span></span></a>
+        <a class="enlace-nav" href="menu.html">Menu<span></span></a>
+        <a class="enlace-nav active" href="contact.html">Contact<span></span></a>
+        <a class="enlace-reserva" href="contact.html#reserve">Reservations</a>
+      </div>
+
+      <button class="btn-hamburguesa" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="menu-movil" id="mobile-menu">
+        <a class="enlace-movil" href="../index.html">Home</a>
+        <a class="enlace-movil" href="team.html">Team</a>
+        <a class="enlace-movil" href="menu.html">Menu</a>
+        <a class="enlace-movil" href="contact.html">Contact</a>
+        <a class="btn-reserva movil-reserva" href="contact.html#reserve">Book a Table</a>
+
+        <div class="menu-movil-footer">
+          <div class="footer-dato">
+            <span class="etiqueta-lujo">Location</span>
+            <p>Madrid, ES</p>
+          </div>
+          <div class="footer-dato">
+            <span class="etiqueta-lujo">Follow</span>
+            <p>@devanur</p>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+
+      <!-- Cabecera -->
+      <section class="seccion-cabecera">
+        <div class="contenedor">
+          <div class="cabecera-interior aparece">
+            <span class="etiqueta-lujo">Get in Touch</span>
+            <h1 class="titulo-pagina">The <span class="dorado">Contact</span></h1>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formulario + info -->
+      <section class="seccion-reserva" id="reserve">
+        <div class="contenedor">
+          <div class="reserva-grid">
+
+            <!-- Formulario -->
+            <div class="reserva-form aparece">
+              <div class="form-cabecera">
+                <h2 class="form-titulo">Reservations</h2>
+                <p class="form-subtitulo">Secure your table for an unforgettable evening.</p>
+              </div>
+
+              <form class="formulario" onsubmit="event.preventDefault();">
+                <div class="form-fila-2">
+                  <div class="campo">
+                    <label class="campo-etiqueta">Full Name</label>
+                    <input class="campo-input" type="text" placeholder="John Doe" />
+                  </div>
+                  <div class="campo">
+                    <label class="campo-etiqueta">Email Address</label>
+                    <input class="campo-input" type="email" placeholder="john@example.com" />
+                  </div>
+                </div>
+
+                <div class="form-fila-3">
+                  <div class="campo">
+                    <label class="campo-etiqueta">Date</label>
+                    <input class="campo-input" type="date" />
+                  </div>
+                  <div class="campo">
+                    <label class="campo-etiqueta">Guests</label>
+                    <select class="campo-input campo-select">
+                      <option value="1">1 Guest</option>
+                      <option value="2" selected>2 Guests</option>
+                      <option value="3">3 Guests</option>
+                      <option value="4">4 Guests</option>
+                      <option value="5">5 Guests</option>
+                      <option value="6">6 Guests</option>
+                      <option value="7">7 Guests</option>
+                      <option value="8">8 Guests</option>
+                    </select>
+                  </div>
+                  <div class="campo">
+                    <label class="campo-etiqueta">Time</label>
+                    <select class="campo-input campo-select">
+                      <option value="19:00">19:00</option>
+                      <option value="19:30">19:30</option>
+                      <option value="20:00" selected>20:00</option>
+                      <option value="20:30">20:30</option>
+                      <option value="21:00">21:00</option>
+                      <option value="21:30">21:30</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="campo">
+                  <label class="campo-etiqueta">Special Requests</label>
+                  <textarea class="campo-input campo-textarea" placeholder="Allergies, celebrations, etc."></textarea>
+                </div>
+
+                <button class="btn-reserva btn-form" type="submit">Confirm Reservation</button>
+              </form>
+            </div>
+
+            <!-- Info lateral -->
+            <div class="reserva-info">
+              <div class="info-datos aparece">
+                <div class="info-dato">
+                  <span class="etiqueta-lujo">Location</span>
+                  <p class="info-texto">123 Gastronomy Lane<br />London, W1S 2RE</p>
+                  <a class="info-enlace" href="#">View on Maps</a>
+                </div>
+                <div class="info-dato">
+                  <span class="etiqueta-lujo">Hours</span>
+                  <p class="info-texto">Tue — Sat<br />19:00 — 23:30</p>
+                  <p class="info-nota">Closed Sun & Mon</p>
+                </div>
+              </div>
+
+              <div class="reseñas aparece">
+                <span class="etiqueta-lujo">Guest Voices</span>
+                <div class="reseñas-lista">
+                  <blockquote class="reseña">
+                    <div class="reseña-estrellas">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                    </div>
+                    <p class="reseña-texto">
+                      "An absolute masterclass in modern dining. The atmosphere is as refined as the menu."
+                    </p>
+                    <footer class="reseña-autor">— Sarah Jenkins, Food Critic</footer>
+                  </blockquote>
+                  <div class="reseñas-separador"></div>
+                  <blockquote class="reseña">
+                    <div class="reseña-estrellas">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.7L14.7 8.5L22 9.2L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.2L9.3 8.5L12 1.7Z"/></svg>
+                    </div>
+                    <p class="reseña-texto">
+                      "The most elegant evening I've spent in years. Devanur is in a league of its own."
+                    </p>
+                    <footer class="reseña-autor">— Michael Thorne</footer>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Mapa -->
+      <section class="seccion-mapa">
+        <iframe class="mapa-iframe"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.905020791717!2d-0.14446602337745!3d51.514947171815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761ad554c335c1%3A0xda2164b934c65c1a!2sMayfair%2C%20London!5e0!3m2!1sen!2suk!4v1710580000000!5m2!1sen!2suk"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-fondo-texto">DVNR</div>
+
+      <div class="footer-interior">
+        <div class="footer-grid">
+
+          <div class="footer-marca">
+            <div class="footer-marca-top">
+              <span class="footer-año">Est. 2026</span>
+              <h2 class="footer-nombre">Deva<span class="dorado">nur</span></h2>
+            </div>
+            <p class="footer-frase">
+              "We believe in the poetry of the ingredient, the silence of the process, and the symphony of the final plate."
+            </p>
+            <div class="footer-redes">
+              <a class="footer-red" href="#">Instagram</a>
+              <a class="footer-red" href="#">X</a>
+              <a class="footer-red" href="#">Facebook</a>
+            </div>
+          </div>
+
+          <div class="footer-info">
+            <div class="footer-nav">
+              <span class="footer-label">Navigation</span>
+              <ul class="footer-nav-lista">
+                <li><a class="footer-enlace" href="../index.html">home</a></li>
+                <li><a class="footer-enlace" href="team.html">team</a></li>
+                <li><a class="footer-enlace" href="menu.html">menu</a></li>
+                <li><a class="footer-enlace" href="contact.html">contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-reservas">
+              <span class="footer-label">Reservations</span>
+              <a class="btn-reserva" href="contact.html#reserve">Book a Table</a>
+            </div>
+          </div>
+
+          <div class="footer-contacto">
+            <div class="footer-dato">
+              <span class="footer-label">Location</span>
+              <p class="footer-dato-texto">Calle de la Excelencia, 42<br />28001 Madrid, Spain</p>
+            </div>
+            <div class="footer-dato">
+              <span class="footer-label">Inquiries</span>
+              <p class="footer-dato-texto">+34 912 345 678</p>
+              <p class="footer-dato-texto">info@devanur.es</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="footer-inferior">
+          <div class="footer-izq">
+            <p class="footer-copyright">© 2026 Devanur Gastronomy.</p>
+            <div class="footer-legal">
+              <a class="footer-enlace" href="#">Privacy</a>
+              <a class="footer-enlace" href="#">Terms</a>
+            </div>
+          </div>
+          <button class="volver-arriba">
+            Back to top
+            <div class="volver-linea"></div>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <button class="boton-flotante" aria-label="Scroll to top">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

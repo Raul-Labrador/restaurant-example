@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Devanur - Gastronomy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <div class="barra-progreso" id="scroll-progress"></div>
+
+    <nav class="navbar" id="navbar">
+      <a class="logo-nav" href="index.html">devanur</a>
+
+      <div class="menu-escritorio">
+        <a class="enlace-nav active" href="index.html">Home<span></span></a>
+        <a class="enlace-nav" href="pages/team.html">Team<span></span></a>
+        <a class="enlace-nav" href="pages/menu.html">Menu<span></span></a>
+        <a class="enlace-nav" href="pages/contact.html">Contact<span></span></a>
+        <a class="enlace-reserva" href="pages/contact.html#reserve">Reservations</a>
+      </div>
+
+      <button class="btn-hamburguesa" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="menu-movil" id="mobile-menu">
+        <a class="enlace-movil" href="index.html">Home</a>
+        <a class="enlace-movil" href="pages/team.html">Team</a>
+        <a class="enlace-movil" href="pages/menu.html">Menu</a>
+        <a class="enlace-movil" href="pages/contact.html">Contact</a>
+        <a class="btn-reserva movil-reserva" href="pages/contact.html#reserve">Book a Table</a>
+
+        <div class="menu-movil-footer">
+          <div class="footer-dato">
+            <span class="etiqueta-lujo">Location</span>
+            <p>Madrid, ES</p>
+          </div>
+          <div class="footer-dato">
+            <span class="etiqueta-lujo">Follow</span>
+            <p>@devanur</p>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="fondo-hero">
+          <img class="img-paralaje" src="assets/img/hero.jpeg" alt="Devanur Hero" />
+          <div class="capa-hero"></div>
+        </div>
+
+        <div class="contenido-hero">
+          <div class="hero-texto aparece">
+            <span class="etiqueta-lujo">Est. 2026 — London</span>
+            <h1 class="titulo-editorial">Devanur</h1>
+            <div class="hero-subtitulo">
+              <div class="linea-dorada"></div>
+              <p class="lema">Gastronomic Poetry</p>
+              <div class="linea-dorada"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-redes aparece">
+          <a class="icono-red" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          </a>
+          <a class="icono-red" href="#" aria-label="X">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"></path><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path></svg>
+          </a>
+          <a class="icono-red" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+          </a>
+        </div>
+
+        <div class="hero-scroll aparece">
+          <p class="scroll-texto">Scroll to explore</p>
+        </div>
+      </section>
+
+      <!-- Historia -->
+      <section class="seccion-historia">
+        <div class="contenedor">
+          <div class="historia-grid">
+            <div class="historia-texto aparece">
+              <span class="etiqueta-lujo">The Origin</span>
+              <h2 class="titulo-seccion">
+                Where time <span class="dorado">slows down</span> and details carry meaning.
+              </h2>
+              <p class="texto-descripcion">
+                Born from the desire to unite technique, sensitivity, and respect for the product. Devanur is a space where craftsmanship and creativity coexist in harmony.
+              </p>
+              <a class="btn-reserva" href="team.html">Meet the Curators</a>
+            </div>
+
+            <div class="historia-fotos aparece-escala">
+              <div class="foto-principal">
+                <img src="assets/img/home-story-1.jpg" alt="Story 1" />
+              </div>
+              <div class="foto-superpuesta">
+                <img src="assets/img/home-story-3.jpg" alt="Story 3" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cita -->
+      <section class="seccion-cita">
+        <div class="contenedor">
+          <div class="cita-interior aparece">
+            <span class="cita-subtitulo">Our Philosophy</span>
+            <h2 class="cita-texto">
+              "Luxury is not in excess, but in intention: simplicity executed with absolute mastery."
+            </h2>
+            <div class="cita-linea"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galería -->
+      <section class="seccion-galeria">
+        <div class="contenedor-ancho">
+          <div class="galeria-grid">
+            <div class="foto-item foto-grande aparece">
+              <img src="assets/img/home-fa-1.jpg" alt="The Atelier" />
+              <div class="foto-overlay"><span class="foto-nombre">The Atelier</span></div>
+            </div>
+            <div class="foto-item aparece">
+              <img src="assets/img/home-fa-2.jpg" alt="Garden Escape" />
+              <div class="foto-overlay"><span class="foto-nombre">Garden Escape</span></div>
+            </div>
+            <div class="foto-item aparece">
+              <img src="assets/img/home-fa-3.jpg" alt="Signature Hall" />
+              <div class="foto-overlay"><span class="foto-nombre">Signature Hall</span></div>
+            </div>
+            <div class="foto-item foto-grande aparece">
+              <img src="assets/img/home-vinedo.jpg" alt="The Cellar" />
+              <div class="foto-overlay"><span class="foto-nombre">The Cellar</span></div>
+            </div>
+            <div class="foto-item foto-grande foto-salmon aparece">
+              <img src="assets/img/home-salmon.jpg" alt="Fresh Harvest" />
+              <div class="foto-overlay"><span class="foto-nombre">Fresh Harvest</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Premios -->
+      <section class="seccion-premios">
+        <div class="contenedor">
+          <div class="premios-cabecera aparece">
+            <h2 class="premios-titulo">Accolades</h2>
+            <p class="premios-subtitulo">
+              Recognized by the world's most prestigious institutions for our commitment to excellence.
+            </p>
+          </div>
+          <div class="premios-grid">
+            <div class="premio aparece">
+              <span class="premio-año">2024</span>
+              <h3 class="premio-nombre">Three Michelin Stars</h3>
+              <p class="premio-descripcion">The highest honor in global gastronomy.</p>
+            </div>
+            <div class="premio aparece">
+              <span class="premio-año">2023</span>
+              <h3 class="premio-nombre">World's 50 Best</h3>
+              <p class="premio-descripcion">Ranked among the top culinary destinations.</p>
+            </div>
+            <div class="premio aparece">
+              <span class="premio-año">2022</span>
+              <h3 class="premio-nombre">James Beard Award</h3>
+              <p class="premio-descripcion">Outstanding restaurant design and experience.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="seccion-cta">
+        <div class="contenedor">
+          <div class="cta-interior">
+            <h2 class="cta-titulo aparece">
+              Begin your <span class="dorado">journey</span>
+            </h2>
+            <a class="btn-reserva aparece" href="pages/contact.html#reserve">Book a Table</a>
+          </div>
+        </div>
+        <div class="cta-linea-top"></div>
+        <div class="cta-linea-bottom"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-fondo-texto">DVNR</div>
+
+      <div class="footer-interior">
+        <div class="footer-grid">
+
+          <div class="footer-marca">
+            <div class="footer-marca-top">
+              <span class="footer-año">Est. 2026</span>
+              <h2 class="footer-nombre">Deva<span class="dorado">nur</span></h2>
+            </div>
+            <p class="footer-frase">
+              "We believe in the poetry of the ingredient, the silence of the process, and the symphony of the final plate."
+            </p>
+            <div class="footer-redes">
+              <a class="footer-red" href="#">Instagram</a>
+              <a class="footer-red" href="#">X</a>
+              <a class="footer-red" href="#">Facebook</a>
+            </div>
+          </div>
+
+          <div class="footer-info">
+            <div class="footer-nav">
+              <span class="footer-label">Navigation</span>
+              <ul class="footer-nav-lista">
+                <li><a class="footer-enlace" href="index.html">home</a></li>
+                <li><a class="footer-enlace" href="pages/team.html">team</a></li>
+                <li><a class="footer-enlace" href="pages/menu.html">menu</a></li>
+                <li><a class="footer-enlace" href="pages/contact.html">contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-reservas">
+              <span class="footer-label">Reservations</span>
+              <a class="btn-reserva" href="pages/contact.html#reserve">Book a Table</a>
+            </div>
+          </div>
+
+          <div class="footer-contacto">
+            <div class="footer-dato">
+              <span class="footer-label">Location</span>
+              <p class="footer-dato-texto">Calle de la Excelencia, 42<br />28001 Madrid, Spain</p>
+            </div>
+            <div class="footer-dato">
+              <span class="footer-label">Inquiries</span>
+              <p class="footer-dato-texto">+34 912 345 678</p>
+              <p class="footer-dato-texto">info@devanur.es</p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="footer-inferior">
+          <div class="footer-izq">
+            <p class="footer-copyright">© 2026 Devanur Gastronomy.</p>
+            <div class="footer-legal">
+              <a class="footer-enlace" href="#">Privacy</a>
+              <a class="footer-enlace" href="#">Terms</a>
+            </div>
+          </div>
+          <button class="volver-arriba">
+            Back to top
+            <div class="volver-linea"></div>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <button class="boton-flotante" aria-label="Scroll to top">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
